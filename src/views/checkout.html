@@ -1,0 +1,29 @@
+<div style="max-width: 600px; margin: 3rem auto; padding: 2rem; background: #0a0e27; border-radius: 15px; border: 1px solid #d4af37; color: white;">
+    <h2 style="color: #d4af37; text-align: center;">Elige tu Método de Pago</h2>
+    <h3 style="text-align: center; color: white; margin-bottom: 2rem;" id="checkoutTotal">$0.00</h3>
+
+    <div style="display: flex; gap: 10px; margin-bottom: 2rem;">
+        <button onclick="app.togglePaymentMethod('card')" style="flex:1; padding:10px; background:#111; color:#d4af37; border:1px solid #d4af37; cursor:pointer;"><i class="fas fa-credit-card"></i> Tarjeta</button>
+        <button onclick="app.togglePaymentMethod('paypal')" style="flex:1; padding:10px; background:#111; color:#3b7bbf; border:1px solid #3b7bbf; cursor:pointer;"><i class="fab fa-paypal"></i> PayPal</button>
+        <button onclick="app.togglePaymentMethod('oxxo')" style="flex:1; padding:10px; background:#111; color:#e01a22; border:1px solid #e01a22; cursor:pointer;"><i class="fas fa-store"></i> OXXO Pay</button>
+    </div>
+
+    <form id="form-card" class="pay-method-form" onsubmit="app.processPayment(event)">
+        <input type="text" placeholder="Número de Tarjeta" required style="width:100%; padding:12px; margin-bottom:10px; background:#050813; color:white; border:1px solid #333;">
+        <div style="display:flex; gap:10px; margin-bottom:15px;">
+            <input type="text" placeholder="MM/AA" required style="flex:1; padding:12px; background:#050813; color:white; border:1px solid #333;">
+            <input type="password" placeholder="CVV" required style="flex:1; padding:12px; background:#050813; color:white; border:1px solid #333;">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">PAGAR CON TARJETA</button>
+    </form>
+
+    <form id="form-paypal" class="pay-method-form" onsubmit="app.processPayment(event)" style="display:none; text-align:center;">
+        <p style="color:#888;">Serás redirigido a PayPal para completar tu compra de forma segura.</p>
+        <button type="submit" style="width:100%; padding:15px; background:#ffc439; color:black; font-weight:bold; border:none; border-radius:5px; cursor:pointer;"><i class="fab fa-paypal"></i> Pagar con PayPal</button>
+    </form>
+
+    <form id="form-oxxo" class="pay-method-form" onsubmit="app.processPayment(event)" style="display:none; text-align:center;">
+        <p style="color:#888;">Generaremos un código de barras para que pagues en cualquier OXXO de Aguascalientes.</p>
+        <button type="submit" style="width:100%; padding:15px; background:#e01a22; color:white; font-weight:bold; border:none; border-radius:5px; cursor:pointer;">GENERAR REFERENCIA OXXO</button>
+    </form>
+</div>

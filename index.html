@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Fit - Aguascalientes</title>
+    
+    <link rel="stylesheet" href="/src/styles/variables.css">
+    <link rel="stylesheet" href="/src/styles/main.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="brand" onclick="app.navigateTo('home')">
+            <i class="fas fa-dumbbell"></i> STUDIO FIT
+        </div>
+        
+        <nav class="nav-menu">
+            <a onclick="app.navigateTo('catalog')">Catálogo</a>
+            <a onclick="app.navigateTo('auction')"><i class="fas fa-gavel"></i> Subasta en Vivo</a>
+            <a onclick="app.navigateTo('community')"><i class="fas fa-users"></i> Comunidad</a>
+            
+            <span class="nav-separator">|</span>
+            
+            <a onclick="app.navigateTo('admin')"><i class="fas fa-user-shield"></i> Admin</a>
+            <a onclick="app.navigateTo('cart')"><i class="fas fa-shopping-cart"></i> Carrito</a>
+            <a onclick="app.navigateTo('login')" id="profile-link" class="profile-btn">Iniciar Sesión</a>
+        </nav>
+    </header>
+
+    <main id="app">
+        </main>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>

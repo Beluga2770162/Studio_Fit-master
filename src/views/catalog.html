@@ -1,0 +1,30 @@
+﻿<div style="background: #050813; min-height: 100vh; padding: 2rem 1rem;">
+    <section style="max-width: 1200px; margin: 0 auto;">
+        <div style="margin-bottom: 2.5rem; display: flex; flex-direction: column; gap: 1.5rem;">
+            <h1 style="color: #d4af37; margin: 0; font-size: 2.5rem; letter-spacing: 1px;">Nuestro Arsenal</h1>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between;">
+                <div style="position: relative; width: 100%; max-width: 400px;">
+                    <i class="fas fa-search" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #888;"></i>
+                    <input type="text" id="searchInput" placeholder="Buscá suplementos o equipo..." 
+                        style="width: 100%; padding: 12px 15px 12px 40px; background: #0a0e27; border: 1px solid #d4af37; border-radius: 30px; color: white; outline: none; font-size: 1rem;">
+                </div>
+
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <button class="filter-btn active" data-category="all">Todos</button>
+                    <button class="filter-btn" data-category="suplementos">Suplementos</button>
+                    <button class="filter-btn" data-category="ropa">Ropa</button>
+                    <button class="filter-btn" data-category="accesorios">Accesorios</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="catalogContainer" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 2rem;">
+            </div>
+    </section>
+</div>
+
+<style>
+    .filter-btn { background: transparent; border: 1px solid #d4af37; color: #d4af37; padding: 8px 22px; border-radius: 25px; cursor: pointer; transition: 0.3s; font-weight: 600; font-size: 0.9rem; }
+    .filter-btn.active, .filter-btn:hover { background: #d4af37; color: #050813; box-shadow: 0 0 15px rgba(212, 175, 55, 0.3); }
+</style>

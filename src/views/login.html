@@ -1,0 +1,30 @@
+﻿<main style="display: flex; flex-direction: column; min-height: 80vh; padding: 2rem 1rem;">
+    <section class="hero" style="background: var(--dark-bg-secondary); border: 2px solid var(--primary-gold); border-radius: 8px; padding: 2rem; margin: 0 auto 2rem; max-width: 600px; text-align: center;">
+        <h1 style="color: var(--primary-gold);">Iniciar Sesión</h1>
+        <p style="color: white;">Bienvenido de vuelta a Studio Fit</p>
+    </section>
+
+    <form onsubmit="app.handleLogin(event)" style="background: var(--dark-bg-secondary); padding: 2.5rem; border: 2px solid var(--primary-gold); border-radius: 12px; max-width: 450px; width: 100%; margin: 0 auto; box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);">
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; color: var(--primary-gold); margin-bottom: 0.5rem;">Correo Electrónico</label>
+            <input type="email" id="loginEmail" placeholder="tu@email.com" required 
+                style="width: 100%; padding: 12px; background: #050813; border: 1px solid #444; color: white; border-radius: 5px; outline: none;">
+        </div>
+        <div style="margin-bottom: 2rem;">
+            <label style="display: block; color: var(--primary-gold); margin-bottom: 0.5rem;">Contraseña</label>
+            <input type="password" id="loginPassword" placeholder="Tu contraseña" required 
+                style="width: 100%; padding: 12px; background: #050813; border: 1px solid #444; color: white; border-radius: 5px; outline: none;">
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; font-weight: bold; margin-bottom: 1.5rem; cursor: pointer;">
+            ENTRAR AL GYM
+        </button>
+
+        <p style="text-align: center; color: #888; font-size: 0.9rem;">
+            ¿No tienes cuenta? 
+            <a onclick="app.navigateTo('register')" style="color: var(--primary-gold); cursor: pointer; font-weight: bold; text-decoration: underline;">
+                Regístrate aquí
+            </a>
+        </p>
+    </form>
+</main>
